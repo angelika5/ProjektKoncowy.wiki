@@ -6,3 +6,9 @@
 * [Test eksploracyjny - zgłaszanie błędu]()
 * [Testy w oparciu o przypadki]()
 * [Raporty (przykładowe)]()
+
+# API - Trello
+
+# API - Simple Book
+
+# Test automatyczny - https://opensource-demo.orangehrmlive.com/ 
