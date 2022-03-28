@@ -1,3 +1,8 @@
-# [Opis projektu](https://github.com/angelika5/ProjektKoncowy/tree/main/MrBuggy3/03%20Plan%20testów)
-
-* [Plan testow](https://github.com/angelika5/ProjektKoncowy/tree/main/MrBuggy3/03%20Plan%20testów)
+# MrBuggy3
+* [Analiza specyfikacji](https://github.com/angelika5/ProjektKoncowy/blob/main/MrBuggy3/01%20Analiza%20specyfikacji/MrBuggy3%20-%20analiza%20specyfikacji.pdf)
+* [Przykładowe wymagania]()
+* [Plan Testów](https://github.com/angelika5/ProjektKoncowy/tree/main/MrBuggy3/03%20Plan%20testów)
+* [Przypadki testowe - logowanie]()
+* [Test eksploracyjny - zgłaszanie błędu]()
+* [Testy w oparciu o przypadki]()
+* [Raporty (przykładowe)]()
